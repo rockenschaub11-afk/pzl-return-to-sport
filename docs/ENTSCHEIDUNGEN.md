@@ -299,6 +299,27 @@ Achtung: Report hat Fehler (KOOS > 100, doppelte Seiten, Einheitenfehler) – nu
 
 **Umsetzung (Nachtrag 26.10.2026, Etappe 7):** Werte in `config/normdaten.json`. Angezeigt nur, wenn **Geschlecht und Altersband genau passen** (16–20 = 16–19 Jahre, 20–30 = 20–29 Jahre, aus dem Geburtsjahr) und die Testung höchstens **1,5 Monate** vom Normzeitpunkt (6/9/12 Mo) entfernt ist – sonst „keine passenden Normdaten“ mit Grund. **Geklärt (Report S. 37, Fußnote S. 29):** „CMJ 30,7 / 34,5 cm“ bei 12 Mo, m 20–30 = Mittelwert nach VKB-OP („Injured“) bzw. Vergleichsgruppe ohne Verletzung („Uninjured“, beim beidbeinigen Sprung die Person). Beide werden angezeigt, die Vergleichsgruppe als eigene graue Zeile (Philipp, 26.10.2026).
 
+**Vergleich Profi-Fußballerinnen (Nachtrag 23.12.2026, Auftrag Philipp):** Für Kraft und Sprünge auf der Platte gab es bei Frauen keine Normdaten. Dort stehen jetzt Werte aus dem VALD Women's Super League Report 2025/26 (S. 11, 12, 14, 15, 17, 18), gleich aufgebaut wie bei den Männern (graue Zusatzinfo in Testkarte und Arztbericht, 6/9/12 Mo ± 1,5, ohne Einfluss auf die Ampel, nicht im Verlaufsdiagramm):
+
+| Test (Median, mittlere 50 %) | Jugend 15–19 Jahre | 20–40 Jahre |
+|---|---|---|
+| Knie-Extension (DynaMo, sitzend) | 543 N (442–640), Seitenunterschied 10 % (4–18) | 479 N (373–567), 9 % (4–18) |
+| Knie-Flexion (DynaMo, Bauchlage) | 260 N (201–322), 8 % (5–15) | 218 N (164–253), 9 % (4–17) |
+| Hüft-Abduktion (ForceFrame, Rückenlage, Knöchel) | 156 N (130–178), 5 % (2–8) | 162 N (146–180), 4 % (2–7) |
+| Plantarflexion sitzend (ForceFrame) | 974 N (758–1180), 9 % (4–15) | 1169 N (995–1350), 6 % (3–11) |
+| IMTP (inkl. Körpergewicht) | 27,0 N/kg (24,5–29,5) | 30,2 N/kg (26,8–33,6) |
+| Drop Jump beidbeinig, Höhe | 29,3 cm (26,7–32,0) | 30,5 cm (27,6–33,5) |
+| CMJ-Höhe | 31,1 cm (28,2–34,3) | 32,8 cm (29,8–35,9) |
+| SL-CMJ-Höhe je Bein | 16,5 cm (14,4–18,6) | 17,4 cm (15,3–19,5) |
+| SL-DJ-Höhe je Bein | 16,3 cm (14,4–18,5) | 17 cm (14,8–18,8) |
+| SL-DJ-RSI je Bein (Höhe/Kontaktzeit) | 0,60 (0,49–0,68) | 0,62 (0,53–0,72) |
+
+Es sind Profis, **keine** Pat. nach VKB-OP – darum eigene Überschrift und „kein Zielwert“. Sprunghöhe aus der **Flugzeit** (wie Meloq), nicht aus dem Impuls (CMJ dort 28,1 / 28,9 cm). RSI = Höhe/Kontaktzeit (Größenordnung wie im ACL-Report), nicht Flugzeit/Kontaktzeit (dort 1,34 / 1,37); RSI-Definition von Meloq weiter offen (6.3). Boxhöhe im Report nicht angegeben.
+
+- **Knie-Flexion trotz Beschriftungsfehler übernommen (Philipp, 23.12.2026, Ausnahme zu F24):** Der Report schreibt „Max Torque (Nm)“, gemeint ist sehr wahrscheinlich die Kraft in N. Der Hinweis steht in der App.
+- **Knie:** Winkel nicht angegeben; Erwachsene laut Report oft in der Reha getestet, darum unter der Jugend. Kraft in N und kg, N/kg gibt der Report nicht an.
+- **Nicht übernommen:** Seated Iso Calf Raise (ForceDecks, beide Beine zusammen, App misst je Bein); NordBord (Nordic, Iso Prone, Iso 30: andere Position als die HHD-Tests); Hüft-Adduktion/-Flexion, Iso Squat, SJ und Hop-Test (kein Test in der App); CMJ-Asymmetrien (Report mit Vorzeichen links/rechts, App ohne).
+
 ## 9a. Export, Import, Sicherung (Nachtrag 26.10.2026, Etappe 10, von Philipp bestätigt)
 
 | Thema | Entscheidung |

@@ -564,6 +564,14 @@
   white-space: nowrap;
 }
 
+/* lange Bewertung („nicht erreicht (Frauen-Regel, blockiert nicht)“) bricht um, statt aus der Tabelle zu ragen */
+.bericht-bewertung .bericht-chip {
+  max-width: 100%;
+  box-sizing: border-box;
+  border-radius: 2.5mm;
+  white-space: normal;
+}
+
 .bericht .ampel-gruen {
   color: #1f6b41;
 }

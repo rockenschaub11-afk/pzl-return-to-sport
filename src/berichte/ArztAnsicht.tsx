@@ -303,6 +303,7 @@ const QUELLEN = [
   'Aspetar ACL Rehabilitation Protocol.',
   'ACL Injuries Part 2 Handbook (Clinical Physio).',
   'VALD Research Normative Data Report – ACL.',
+  'VALD Women’s Super League Report 2025/26 (Vergleich Profi-Fußballerinnen).',
   'Hawkin Dynamics, ODS System; McMahon et al., Strength Cond J 2021 (Output / Driver / Strategy).',
 ]
 
@@ -406,7 +407,9 @@ function Methodik({ protokolle, endtestung }: { protokolle: ArztBericht['protoko
         <dd>
           LSI zur Vorverletzung: betroffen im Verhältnis zum eingetragenen Wert vor der Verletzung, ohne Ampel. Normdaten „typisch nach VKB-OP“ (VALD Research
           Normative Data Report, Mittelwert ± 1 SD) stehen nur, wenn Geschlecht, Altersband und Zeitpunkt (6 / 9 / 12 Monate, ± {NORMDATEN.toleranzMonate.toLocaleString('de-AT')}{' '}
-          Monate) genau passen – ohne Einfluss auf die Bewertung.
+          Monate) genau passen – ohne Einfluss auf die Bewertung. Bei Frauen stehen für HHD, Plantarflexion,
+          Sprünge auf der Platte und IMTP Werte von Profi-Fußballerinnen (VALD Women’s Super League Report 2025/26, Median und mittlere 50 %) – ein
+          Vergleich, kein Zielwert nach VKB-OP.
         </dd>
         {endtestung && (
           <>

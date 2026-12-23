@@ -433,7 +433,7 @@ export default function TestKarte(props: Props) {
         )}
         {props.normdaten && (
           <details className="test-mehr test-normdaten">
-            <summary>Normdaten (typisch nach VKB-OP)</summary>
+            <summary>{props.normdaten.titel}</summary>
             <div className="normdaten">
             {props.normdaten.keine ? (
               <p>{props.normdaten.keine}</p>

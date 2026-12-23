@@ -165,6 +165,8 @@ describe('Arztbericht', () => {
     const tests = arztBericht(patient, ende).bloecke.flatMap((x) => x.tests)
     expect(tests.find((t) => t.test.id === 'cmj')!.normdaten).toMatch(/^Typisch nach VKB-OP \(12 Mo, männlich 20–30\): Sprunghöhe: 30,7 cm .*Vergleich ohne Verletzung/)
     expect(tests.find((t) => t.test.id === 'hhd_knie_ext')!.normdaten).toBeNull()
+    const frau = arztBericht({ ...patient, geschlecht: 'weiblich' }, ende).bloecke.flatMap((x) => x.tests)
+    expect(frau.find((t) => t.test.id === 'cmj')!.normdaten).toMatch(/^Vergleich Profi-Fußballerinnen.*Median 32,8 cm.*kein Zielwert/)
     const ohneGeschlecht = arztBericht({ ...patient, geschlecht: '' }, ende).bloecke.flatMap((x) => x.tests)
     expect(ohneGeschlecht.find((t) => t.test.id === 'cmj')!.normdaten).toBeNull()
 

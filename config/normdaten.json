@@ -3,7 +3,11 @@
     "Normdaten (VALD Research Normative Data Report – ACL), docs/ENTSCHEIDUNGEN.md 9. Nur graue Zusatzinfo „typisch nach VKB-OP“, ohne Einfluss auf die Ampel (F24).",
     "Angezeigt nur, wenn Geschlecht und Altersband genau passen und die Testung höchstens toleranzMonate vom Normzeitpunkt entfernt ist (Etappe-7-Frage 7).",
     "seite: betroffen/gesund bei einbeinigen Werten; von/bis = Mittelwert −1 SD / +1 SD.",
-    "vergleich: true = Vergleichsgruppe ohne Verletzung („Uninjured“, bei beidbeinigen Tests die Person, Report S. 29) – eigene graue Zeile."
+    "vergleich: true = Vergleichsgruppe ohne Verletzung („Uninjured“, bei beidbeinigen Tests die Person, Report S. 29) – eigene graue Zeile.",
+    "vergleichsgruppen: Profi-Fußballerinnen (VALD Women's Super League Report 2025/26, S. 11, 12, 14, 15, 17, 18), ohne Bezug zur VKB-OP. p25/p75 = mittlere 50 %. Anzeige zu denselben Zeitpunkten wie oben.",
+    "vergleichsgruppen: Sprunghöhe aus der Flugzeit („Flight Time“, wie Meloq), nicht aus dem Impuls; RSI = Sprunghöhe/Kontaktzeit („Jump Height [FT/CT]“, Größenordnung wie im ACL-Report), nicht Flugzeit/Kontaktzeit.",
+    "vergleichsgruppen: Knie-Flexion ist im Report (S. 12) als „Max Torque (Nm)“ beschriftet, gelesen als Kraft in N (218 Nm wären doppelt so viel wie am NordBord im selben Report, 106 Nm). Übernommen auf Entscheidung Philipp, 23.12.2026.",
+    "vergleichsgruppen: Seitenunterschied – der Report zählt die Perzentile umgekehrt (25. = größer), hier der Größe nach geordnet."
   ],
   "quelle": "VALD Research Normative Data Report – ACL",
   "toleranzMonate": 1.5,
@@ -90,6 +94,66 @@
       ]
     }
   ],
+  "vergleichsgruppen": [
+    {
+      "id": "wsl-jugend",
+      "name": "Profi-Fußballerinnen, Jugend 15–19 Jahre",
+      "quelle": "VALD Women's Super League Report 2025/26",
+      "geschlecht": "weiblich",
+      "von": 15,
+      "bis": 19,
+      "werte": [
+        { "test": "hhd_knie_ext", "name": "Kraft je Bein", "median": 543, "p25": 442, "p75": 640, "einheit": "N" },
+        { "test": "hhd_knie_ext", "name": "Seitenunterschied", "median": 10, "p25": 4, "p75": 18, "einheit": "%" },
+        { "test": "hhd_knie_flex", "name": "Kraft je Bein", "median": 260, "p25": 201, "p75": 322, "einheit": "N" },
+        { "test": "hhd_knie_flex", "name": "Seitenunterschied", "median": 8, "p25": 5, "p75": 15, "einheit": "%" },
+        { "test": "hhd_hueft_abd", "name": "Kraft je Bein", "median": 156, "p25": 130, "p75": 178, "einheit": "N" },
+        { "test": "hhd_hueft_abd", "name": "Seitenunterschied", "median": 5, "p25": 2, "p75": 8, "einheit": "%" },
+        { "test": "plantarflexion", "name": "Kraft je Bein", "median": 974, "p25": 758, "p75": 1180, "einheit": "N" },
+        { "test": "plantarflexion", "name": "Seitenunterschied", "median": 9, "p25": 4, "p75": 15, "einheit": "%" },
+        { "test": "imtp", "name": "Peak Force relativ", "median": 27, "p25": 24.5, "p75": 29.5, "einheit": "N/kg" },
+        { "test": "dj_bilateral", "name": "Sprunghöhe", "median": 29.3, "p25": 26.7, "p75": 32, "einheit": "cm" },
+        { "test": "cmj", "name": "Sprunghöhe", "median": 31.1, "p25": 28.2, "p75": 34.3, "einheit": "cm" },
+        { "test": "sl_cmj", "name": "Sprunghöhe je Bein", "median": 16.5, "p25": 14.4, "p75": 18.6, "einheit": "cm" },
+        { "test": "sl_dj", "name": "Sprunghöhe je Bein", "median": 16.3, "p25": 14.4, "p75": 18.5, "einheit": "cm" },
+        { "test": "sl_dj", "name": "RSI je Bein (Höhe/Kontaktzeit)", "median": 0.6, "p25": 0.49, "p75": 0.68, "einheit": "" }
+      ]
+    },
+    {
+      "id": "wsl-erwachsene",
+      "name": "Profi-Fußballerinnen, 20–40 Jahre",
+      "quelle": "VALD Women's Super League Report 2025/26",
+      "geschlecht": "weiblich",
+      "von": 20,
+      "bis": 40,
+      "werte": [
+        { "test": "hhd_knie_ext", "name": "Kraft je Bein", "median": 479, "p25": 373, "p75": 567, "einheit": "N" },
+        { "test": "hhd_knie_ext", "name": "Seitenunterschied", "median": 9, "p25": 4, "p75": 18, "einheit": "%" },
+        { "test": "hhd_knie_flex", "name": "Kraft je Bein", "median": 218, "p25": 164, "p75": 253, "einheit": "N" },
+        { "test": "hhd_knie_flex", "name": "Seitenunterschied", "median": 9, "p25": 4, "p75": 17, "einheit": "%" },
+        { "test": "hhd_hueft_abd", "name": "Kraft je Bein", "median": 162, "p25": 146, "p75": 180, "einheit": "N" },
+        { "test": "hhd_hueft_abd", "name": "Seitenunterschied", "median": 4, "p25": 2, "p75": 7, "einheit": "%" },
+        { "test": "plantarflexion", "name": "Kraft je Bein", "median": 1169, "p25": 995, "p75": 1350, "einheit": "N" },
+        { "test": "plantarflexion", "name": "Seitenunterschied", "median": 6, "p25": 3, "p75": 11, "einheit": "%" },
+        { "test": "imtp", "name": "Peak Force relativ", "median": 30.2, "p25": 26.8, "p75": 33.6, "einheit": "N/kg" },
+        { "test": "dj_bilateral", "name": "Sprunghöhe", "median": 30.5, "p25": 27.6, "p75": 33.5, "einheit": "cm" },
+        { "test": "cmj", "name": "Sprunghöhe", "median": 32.8, "p25": 29.8, "p75": 35.9, "einheit": "cm" },
+        { "test": "sl_cmj", "name": "Sprunghöhe je Bein", "median": 17.4, "p25": 15.3, "p75": 19.5, "einheit": "cm" },
+        { "test": "sl_dj", "name": "Sprunghöhe je Bein", "median": 17, "p25": 14.8, "p75": 18.8, "einheit": "cm" },
+        { "test": "sl_dj", "name": "RSI je Bein (Höhe/Kontaktzeit)", "median": 0.62, "p25": 0.53, "p75": 0.72, "einheit": "" }
+      ]
+    }
+  ],
+  "vergleichHinweise": {
+    "alle": "Vergleich mit Profis, nicht mit Pat. nach VKB-OP – kein Zielwert.",
+    "hhd_knie_ext": "Kniewinkel im Report nicht angegeben. Erwachsene Profis werden laut Report oft in der Reha getestet – ihre Werte liegen darum unter denen der Jugend.",
+    "hhd_knie_flex": "Kniewinkel im Report nicht angegeben; Einheit dort als Nm beschriftet, hier als N gelesen. Erwachsene Profis werden laut Report oft in der Reha getestet – ihre Werte liegen darum unter denen der Jugend.",
+    "hhd_hueft_abd": "Rückenlage, Widerstand am Knöchel, aber am ForceFrame gemessen – nicht mit dem Handdynamometer.",
+    "plantarflexion": "Im Sitzen, aber am ForceFrame gemessen – nicht auf der Kraftmessplatte.",
+    "imtp": "Kraft inklusive Körpergewicht.",
+    "dj_bilateral": "Boxhöhe im Report nicht angegeben.",
+    "sl_dj": "Boxhöhe im Report nicht angegeben."
+  },
   "hinweise": {
     "sl_dj": "Normdaten mit 15-cm-Box – mit anderer Boxhöhe gemessen, darum nur eingeschränkt vergleichbar."
   }
